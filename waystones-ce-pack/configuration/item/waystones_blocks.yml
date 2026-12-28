@@ -1,0 +1,3382 @@
+items:
+  waystones:waystone:
+    data:
+      item_name: <!i><lang:item.waystones.waystone>
+    model: waystones:item/waystone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/waystone_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/waystone_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/waystone_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/waystone_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/waystone_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/waystone_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/waystone_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/waystone_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:mossy_waystone:
+    data:
+      item_name: <!i><lang:item.waystones.mossy_waystone>
+    model: waystones:item/mossy_waystone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/mossy_waystone_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/mossy_waystone_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/mossy_waystone_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/mossy_waystone_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/mossy_waystone_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/mossy_waystone_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/mossy_waystone_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/mossy_waystone_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:sandy_waystone:
+    data:
+      item_name: <!i><lang:item.waystones.sandy_waystone>
+    model: waystones:item/sandy_waystone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sandy_waystone_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sandy_waystone_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sandy_waystone_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sandy_waystone_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sandy_waystone_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sandy_waystone_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sandy_waystone_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sandy_waystone_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:blackstone_waystone:
+    data:
+      item_name: <!i><lang:item.waystones.blackstone_waystone>
+    model: waystones:item/blackstone_waystone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/blackstone_waystone_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/blackstone_waystone_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/blackstone_waystone_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/blackstone_waystone_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/blackstone_waystone_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/blackstone_waystone_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/blackstone_waystone_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/blackstone_waystone_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:deepslate_waystone:
+    data:
+      item_name: <!i><lang:item.waystones.deepslate_waystone>
+    model: waystones:item/deepslate_waystone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/deepslate
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/deepslate_waystone_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/deepslate_waystone_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/deepslate_waystone_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/deepslate_waystone_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/deepslate_waystone_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/deepslate_waystone_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/deepslate_waystone_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/deepslate_waystone_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:end_stone_waystone:
+    data:
+      item_name: <!i><lang:item.waystones.end_stone_waystone>
+    model: waystones:item/end_stone_waystone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/end_stone_waystone_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/end_stone_waystone_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/end_stone_waystone_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/end_stone_waystone_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/end_stone_waystone_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/end_stone_waystone_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/end_stone_waystone_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/end_stone_waystone_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:orange_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.orange_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的橙色共享石碑"
+    model: waystones:item/orange_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_orange_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_orange_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_orange_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_orange_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_orange_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_orange_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_orange_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_orange_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:magenta_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.magenta_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的品红色共享石碑"
+    model: waystones:item/magenta_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_magenta_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_magenta_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_magenta_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_magenta_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_magenta_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_magenta_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_magenta_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_magenta_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:light_blue_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.light_blue_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的淡蓝色共享石碑"
+    model: waystones:item/light_blue_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_blue_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_blue_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_blue_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_blue_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_blue_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_blue_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_blue_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_blue_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:yellow_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.yellow_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的黄色共享石碑"
+    model: waystones:item/yellow_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_yellow_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_yellow_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_yellow_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_yellow_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_yellow_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_yellow_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_yellow_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_yellow_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:lime_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.lime_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的黄绿色共享石碑"
+    model: waystones:item/lime_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_lime_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_lime_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_lime_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_lime_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_lime_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_lime_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_lime_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_lime_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:pink_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.pink_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的粉色共享石碑"
+    model: waystones:item/pink_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_pink_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_pink_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_pink_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_pink_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_pink_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_pink_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_pink_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_pink_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:gray_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.gray_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的灰色共享石碑"
+    model: waystones:item/gray_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_gray_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_gray_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_gray_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_gray_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_gray_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_gray_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_gray_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_gray_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:light_gray_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.light_gray_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的淡灰色共享石碑"
+    model: waystones:item/light_gray_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_gray_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_gray_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_gray_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_gray_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_gray_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_gray_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_gray_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_light_gray_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:cyan_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.cyan_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的青色共享石碑"
+    model: waystones:item/cyan_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_cyan_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_cyan_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_cyan_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_cyan_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_cyan_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_cyan_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_cyan_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_cyan_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:purple_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.purple_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的紫色共享石碑"
+    model: waystones:item/purple_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_purple_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_purple_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_purple_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_purple_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_purple_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_purple_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_purple_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_purple_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:blue_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.blue_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的蓝色共享石碑"
+    model: waystones:item/blue_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_blue_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_blue_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_blue_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_blue_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_blue_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_blue_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_blue_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_blue_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:brown_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.brown_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的棕色共享石碑"
+    model: waystones:item/brown_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_brown_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_brown_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_brown_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_brown_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_brown_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_brown_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_brown_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_brown_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:green_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.green_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的绿色共享石碑"
+    model: waystones:item/green_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_green_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_green_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_green_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_green_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_green_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_green_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_green_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_green_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:red_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.red_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的红色共享石碑"
+    model: waystones:item/red_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_red_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_red_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_red_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_red_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_red_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_red_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_red_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_red_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:black_sharestone:
+    data:
+      item_name: <!i><lang:item.waystones.black_sharestone>
+      lore:
+        - "<!i><gray>传送到其他任意的黑色共享石碑"
+    model: waystones:item/black_sharestone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_black_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_black_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_black_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_black_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_black_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_black_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_black_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/sharestone_black_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:white_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.white_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/white_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_white_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_white_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_white_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_white_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_white_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_white_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_white_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_white_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:orange_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.orange_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/orange_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_orange_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_orange_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_orange_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_orange_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_orange_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_orange_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_orange_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_orange_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:magenta_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.magenta_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/magenta_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_magenta_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_magenta_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_magenta_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_magenta_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_magenta_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_magenta_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_magenta_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_magenta_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:light_blue_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.light_blue_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/light_blue_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_blue_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_blue_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_blue_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_blue_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_blue_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_blue_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_blue_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_blue_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:yellow_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.yellow_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/yellow_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_yellow_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_yellow_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_yellow_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_yellow_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_yellow_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_yellow_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_yellow_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_yellow_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:lime_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.lime_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/lime_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_lime_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_lime_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_lime_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_lime_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_lime_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_lime_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_lime_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_lime_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:pink_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.pink_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/pink_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_pink_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_pink_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_pink_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_pink_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_pink_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_pink_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_pink_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_pink_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:gray_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.gray_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/gray_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_gray_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_gray_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_gray_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_gray_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_gray_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_gray_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_gray_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_gray_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:light_gray_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.light_gray_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/light_gray_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_gray_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_gray_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_gray_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_gray_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_gray_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_gray_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_gray_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_light_gray_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:cyan_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.cyan_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/cyan_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_cyan_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_cyan_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_cyan_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_cyan_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_cyan_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_cyan_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_cyan_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_cyan_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:purple_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.purple_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/purple_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_purple_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_purple_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_purple_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_purple_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_purple_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_purple_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_purple_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_purple_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:blue_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.blue_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/blue_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_blue_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_blue_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_blue_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_blue_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_blue_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_blue_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_blue_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_blue_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:brown_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.brown_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/brown_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_brown_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_brown_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_brown_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_brown_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_brown_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_brown_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_brown_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_brown_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:green_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.green_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/green_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_green_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_green_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_green_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_green_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_green_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_green_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_green_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_green_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:red_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.red_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/red_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_red_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_red_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_red_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_red_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_red_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_red_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_red_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_red_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:black_portstone:
+    data:
+      item_name: <!i><lang:item.waystones.black_portstone>
+      lore:
+        - "<!i><gray>无法作为传送目标"
+    model: waystones:item/black_portstone
+    behavior:
+      type: double_high_block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/solid_1x1x1
+          overrides:
+            is_suffocating: false
+            hardness: 5.0
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        behaviors:
+          - type: double_high_block
+        states:
+          properties:
+            half:
+              type: double_block_half
+              default: lower
+            facing:
+              type: 4-direction
+              default: north
+          appearances:
+            lower_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_black_bottom
+            lower_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_black_bottom
+                y: 90
+            lower_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_black_bottom
+                y: 180
+            lower_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_black_bottom
+                y: 270
+            upper_north:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_black_top
+            upper_east:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_black_top
+                y: 90
+            upper_south:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_black_top
+                y: 180
+            upper_west:
+              auto_state: solid
+              model:
+                path: waystones:block/portstone_black_top
+                y: 270
+          variants:
+            half=lower,facing=north:
+              appearance: lower_north
+            half=lower,facing=east:
+              appearance: lower_east
+            half=lower,facing=south:
+              appearance: lower_south
+            half=lower,facing=west:
+              appearance: lower_west
+            half=upper,facing=north:
+              appearance: upper_north
+            half=upper,facing=east:
+              appearance: upper_east
+            half=upper,facing=south:
+              appearance: upper_south
+            half=upper,facing=west:
+              appearance: upper_west
+  waystones:warp_plate:
+    data:
+      item_name: <!i><lang:item.waystones.warp_plate>
+    model: waystones:block/warp_plate
+    behavior:
+      type: block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          template:
+            - default:sound/stone
+            - default:settings/transparent_1x1x1
+          overrides:
+            hardness: 3.5
+            resistance: 2000.0
+            instrument: basedrum
+            map_color: stone
+            correct_tools: ["#minecraft:pickaxes"]
+            required_break_power: 1
+            push_reaction: block
+            tags: ["minecraft:mineable/pickaxe"]
+        states:
+          auto_state: lower_tripwire
+          model:
+            path: waystones:block/warp_plate

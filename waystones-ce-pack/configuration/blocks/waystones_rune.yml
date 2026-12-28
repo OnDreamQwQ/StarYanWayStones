@@ -1,0 +1,34 @@
+blocks:
+  waystones:rune_overlay:
+    settings:
+      template:
+        - default:hardness/none
+        - default:settings/transparent_1x1x1
+      overrides:
+        push_reaction: block
+    state:
+      auto_state: solid
+      model:
+        path: waystones:block/rune_overlay
+  waystones:rune_overlay_blackstone:
+    settings:
+      template:
+        - default:hardness/none
+        - default:settings/transparent_1x1x1
+      overrides:
+        push_reaction: block
+    state:
+      auto_state: solid
+      model:
+        path: waystones:block/rune_overlay_blackstone
+  waystones:rune_overlay_end_stone:
+    settings:
+      template:
+        - default:hardness/none
+        - default:settings/transparent_1x1x1
+      overrides:
+        push_reaction: block
+    state:
+      auto_state: solid
+      model:
+        path: waystones:block/rune_overlay_end_stone

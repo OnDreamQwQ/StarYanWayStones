@@ -1,0 +1,632 @@
+recipes:
+  waystones:black_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:black_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:black_portstone
+      count: 1
+  waystones:black_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:black_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:black_sharestone
+      count: 1
+  waystones:blackstone_waystone:
+    type: shaped
+    category: misc
+    pattern:
+      - " S "
+      - "SWS"
+      - "SSS"
+    ingredients:
+      S: minecraft:blackstone
+      W: waystones:warp_stone
+    result:
+      id: waystones:blackstone_waystone
+      count: 1
+  waystones:blank_scroll:
+    type: shaped
+    category: misc
+    pattern:
+      - "GFG"
+      - "PPP"
+    ingredients:
+      F: minecraft:feather
+      G: minecraft:gold_nugget
+      P: minecraft:paper
+    result:
+      id: waystones:blank_scroll
+      count: 3
+  waystones:blue_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:blue_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:blue_portstone
+      count: 1
+  waystones:blue_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:blue_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:blue_sharestone
+      count: 1
+  waystones:brown_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:brown_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:brown_portstone
+      count: 1
+  waystones:brown_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:brown_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:brown_sharestone
+      count: 1
+  waystones:cyan_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:cyan_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:cyan_portstone
+      count: 1
+  waystones:cyan_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:cyan_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:cyan_sharestone
+      count: 1
+  waystones:deepslate_waystone:
+    type: shaped
+    category: misc
+    pattern:
+      - " S "
+      - "SWS"
+      - "SSS"
+    ingredients:
+      S: minecraft:deepslate
+      W: waystones:warp_stone
+    result:
+      id: waystones:deepslate_waystone
+      count: 1
+  waystones:dormant_shard:
+    type: shaped
+    category: misc
+    pattern:
+      - " A "
+      - "AFA"
+      - " A "
+    ingredients:
+      A: minecraft:amethyst_shard
+      F: minecraft:flint
+    result:
+      id: waystones:dormant_shard
+      count: 1
+  waystones:end_stone_waystone:
+    type: shaped
+    category: misc
+    pattern:
+      - " S "
+      - "SWS"
+      - "SSS"
+    ingredients:
+      S: minecraft:end_stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:end_stone_waystone
+      count: 1
+  waystones:gray_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:gray_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:gray_portstone
+      count: 1
+  waystones:gray_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:gray_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:gray_sharestone
+      count: 1
+  waystones:green_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:green_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:green_portstone
+      count: 1
+  waystones:green_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:green_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:green_sharestone
+      count: 1
+  waystones:light_blue_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:light_blue_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:light_blue_portstone
+      count: 1
+  waystones:light_blue_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:light_blue_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:light_blue_sharestone
+      count: 1
+  waystones:light_gray_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:light_gray_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:light_gray_portstone
+      count: 1
+  waystones:light_gray_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:light_gray_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:light_gray_sharestone
+      count: 1
+  waystones:lime_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:lime_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:lime_portstone
+      count: 1
+  waystones:lime_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:lime_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:lime_sharestone
+      count: 1
+  waystones:magenta_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:magenta_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:magenta_portstone
+      count: 1
+  waystones:magenta_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:magenta_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:magenta_sharestone
+      count: 1
+  waystones:mossy_waystone:
+    type: shaped
+    category: misc
+    pattern:
+      - " S "
+      - "SWS"
+      - "SSS"
+    ingredients:
+      S: minecraft:mossy_stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:mossy_waystone
+      count: 1
+  waystones:mossy_waystone_from_moss_blocks:
+    type: shapeless
+    category: misc
+    ingredients:
+      - waystones:waystone
+      - minecraft:moss_block
+      - minecraft:moss_block
+      - minecraft:moss_block
+    result:
+      id: waystones:mossy_waystone
+      count: 1
+  waystones:mossy_waystone_from_vines:
+    type: shapeless
+    category: misc
+    ingredients:
+      - waystones:waystone
+      - minecraft:vine
+      - minecraft:vine
+      - minecraft:vine
+    result:
+      id: waystones:mossy_waystone
+      count: 1
+  waystones:orange_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:orange_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:orange_portstone
+      count: 1
+  waystones:orange_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:orange_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:orange_sharestone
+      count: 1
+  waystones:pink_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:pink_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:pink_portstone
+      count: 1
+  waystones:pink_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:pink_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:pink_sharestone
+      count: 1
+  waystones:purple_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:purple_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:purple_portstone
+      count: 1
+  waystones:purple_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:purple_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:purple_sharestone
+      count: 1
+  waystones:red_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:red_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:red_portstone
+      count: 1
+  waystones:red_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:red_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:red_sharestone
+      count: 1
+  waystones:return_scroll:
+    type: shaped
+    category: misc
+    pattern:
+      - "GIG"
+      - "PPP"
+    ingredients:
+      G: minecraft:gold_nugget
+      I: minecraft:ink_sac
+      P: minecraft:paper
+    result:
+      id: waystones:return_scroll
+      count: 3
+  waystones:sandy_waystone:
+    type: shaped
+    category: misc
+    pattern:
+      - " S "
+      - "SWS"
+      - "SSS"
+    ingredients:
+      S: minecraft:chiseled_sandstone
+      W: waystones:warp_stone
+    result:
+      id: waystones:sandy_waystone
+      count: 1
+  waystones:warp_plate:
+    type: shaped
+    category: misc
+    pattern:
+      - "SAS"
+      - "AFA"
+      - "SAS"
+    ingredients:
+      A: minecraft:amethyst_shard
+      F: minecraft:flint
+      S: minecraft:stone_bricks
+    result:
+      id: waystones:warp_plate
+      count: 1
+  waystones:warp_scroll:
+    type: shaped
+    category: misc
+    pattern:
+      - "GIG"
+      - "GAG"
+      - "PPP"
+    ingredients:
+      A: minecraft:amethyst_shard
+      G: minecraft:gold_nugget
+      I: minecraft:ink_sac
+      P: minecraft:paper
+    result:
+      id: waystones:warp_scroll
+      count: 3
+  waystones:warp_stone:
+    type: shaped
+    category: misc
+    pattern:
+      - "AEA"
+      - "EGE"
+      - "AEA"
+    ingredients:
+      A: minecraft:amethyst_shard
+      E: minecraft:ender_pearl
+      G: minecraft:gold_ingot
+    result:
+      id: waystones:warp_stone
+      count: 1
+  waystones:waystone:
+    type: shaped
+    category: misc
+    pattern:
+      - " S "
+      - "SWS"
+      - "SSS"
+    ingredients:
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:waystone
+      count: 1
+  waystones:white_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - " S "
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:white_portstone
+      count: 1
+  waystones:yellow_portstone:
+    type: shaped
+    category: misc
+    pattern:
+      - "DSD"
+      - "SWS"
+      - "BBB"
+    ingredients:
+      B: minecraft:stone_bricks
+      D: minecraft:yellow_dye
+      S: minecraft:stone_brick_slab
+      W: waystones:warp_stone
+    result:
+      id: waystones:yellow_portstone
+      count: 1
+  waystones:yellow_sharestone:
+    type: shaped
+    category: misc
+    pattern:
+      - "SSS"
+      - "DWD"
+      - "SSS"
+    ingredients:
+      D: minecraft:yellow_dye
+      S: minecraft:stone_bricks
+      W: waystones:warp_stone
+    result:
+      id: waystones:yellow_sharestone
+      count: 1

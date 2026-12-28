@@ -1,0 +1,39 @@
+# StarYanWaystones 配置文件
+
+costs:
+  xp:
+    # 是否启用传送经验消耗（经验点数，非等级）
+    enabled: true
+    # 同维度：每格距离消耗经验点数 = 距离 × 该系数
+    points-per-block: 0.01
+    # 单次传送最大经验点数
+    max-points: 27
+    # 跨维度固定经验点数
+    interdimensional-points: 27
+  warp-stone-durability:
+    # 传送石传送成功后是否消耗耐久
+    enabled: true
+    # 每次消耗的耐久点数（传送石总耐久 10000）
+    points: 80
+
+warp-plate:
+  # 玩家站在传送石盘上多少 tick 后触发传送（20 tick = 1 秒）
+  use-ticks: 15
+  # 沉眠碎片放入后多少 tick 自动共鸣（30 tick = 1.5 秒）
+  attune-ticks: 30
+
+scrolls:
+  # 传送卷轴 / 返回卷轴 / 绑定卷轴 的右键蓄力时长（tick）
+  use-ticks: 32
+
+items:
+  # 传送石的右键蓄力时长（tick）
+  warp-stone-use-ticks: 32
+
+settings:
+  # 传送石碑名称最大长度
+  max-name-length: 32
+  # 普通玩家是否可以把石碑可见性设为“所有人可见”（GLOBAL）
+  allow-global-visibility-by-players: true
+  # 拴绳生物随传策略：enabled=随传（凋灵除外）；no_dimensional=仅同维度随传；disabled=拴着生物时禁止传送
+  transport-leashed: enabled

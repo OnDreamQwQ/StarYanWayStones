@@ -1,0 +1,58 @@
+categories:
+  waystones:waystones:
+    name: "<!i><gradient:#5ce1e6:#8a7dff>传送石碑</gradient>"
+    lore:
+      - "<!i><gray>传送石碑与相关物品"
+    icon: waystones:waystone
+    priority: 10
+    hidden: false
+    source:
+      type: list
+      list:
+        - waystones:waystone
+        - waystones:mossy_waystone
+        - waystones:sandy_waystone
+        - waystones:blackstone_waystone
+        - waystones:deepslate_waystone
+        - waystones:end_stone_waystone
+        - waystones:orange_sharestone
+        - waystones:magenta_sharestone
+        - waystones:light_blue_sharestone
+        - waystones:yellow_sharestone
+        - waystones:lime_sharestone
+        - waystones:pink_sharestone
+        - waystones:gray_sharestone
+        - waystones:light_gray_sharestone
+        - waystones:cyan_sharestone
+        - waystones:purple_sharestone
+        - waystones:blue_sharestone
+        - waystones:brown_sharestone
+        - waystones:green_sharestone
+        - waystones:red_sharestone
+        - waystones:black_sharestone
+        - waystones:white_portstone
+        - waystones:orange_portstone
+        - waystones:magenta_portstone
+        - waystones:light_blue_portstone
+        - waystones:yellow_portstone
+        - waystones:lime_portstone
+        - waystones:pink_portstone
+        - waystones:gray_portstone
+        - waystones:light_gray_portstone
+        - waystones:cyan_portstone
+        - waystones:purple_portstone
+        - waystones:blue_portstone
+        - waystones:brown_portstone
+        - waystones:green_portstone
+        - waystones:red_portstone
+        - waystones:black_portstone
+        - waystones:warp_plate
+        - waystones:warp_scroll
+        - waystones:bound_scroll
+        - waystones:return_scroll
+        - waystones:blank_scroll
+        - waystones:warp_stone
+        - waystones:dormant_shard
+        - waystones:attuned_shard
+        - waystones:crumbling_attuned_shard
+        - waystones:deepslate_shard

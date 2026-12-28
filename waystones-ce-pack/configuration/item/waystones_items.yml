@@ -1,0 +1,67 @@
+items:
+  waystones:warp_scroll:
+    material: paper
+    data:
+      item_name: <!i><lang:item.waystones.warp_scroll>
+    model: waystones:item/warp_scroll
+  waystones:bound_scroll:
+    material: paper
+    data:
+      item_name: <!i><lang:item.waystones.bound_scroll>
+      components:
+        minecraft:enchantment_glint_override: true
+    model: waystones:item/bound_scroll
+  waystones:return_scroll:
+    material: paper
+    data:
+      item_name: <!i><lang:item.waystones.return_scroll>
+      components:
+        minecraft:enchantment_glint_override: true
+    model: waystones:item/return_scroll
+  waystones:blank_scroll:
+    material: paper
+    data:
+      item_name: <!i><lang:item.waystones.blank_scroll>
+    model: waystones:item/blank_scroll
+  waystones:warp_stone:
+    material: paper
+    data:
+      item_name: <!i><lang:item.waystones.warp_stone>
+      max_damage: 10000
+      components:
+        minecraft:enchantment_glint_override: true
+        minecraft:max_stack_size: 1
+    model: waystones:item/warp_stone
+  waystones:dormant_shard:
+    material: paper
+    data:
+      item_name: <!i><lang:item.waystones.dormant_shard>
+      lore:
+        - "<!i><gray>将这块碎片插到一块传送石盘中进行调整"
+    model: waystones:item/dormant_shard
+  waystones:attuned_shard:
+    material: paper
+    data:
+      item_name: <!i><lang:item.waystones.attuned_shard>
+      components:
+        minecraft:enchantment_glint_override: true
+      lore:
+        - "<!i><gray>将这块碎片带给另一块传送石盘"
+    model: waystones:item/attuned_shard
+  waystones:crumbling_attuned_shard:
+    material: paper
+    data:
+      item_name: <!i><lang:item.waystones.crumbling_attuned_shard>
+      components:
+        minecraft:enchantment_glint_override: true
+      lore:
+        - "<!i><gray>将这块碎片带给另一块传送石盘"
+        - "<!i><gray>下次传送时将会被消耗掉"
+    model: waystones:item/crumbling_attuned_shard
+  waystones:deepslate_shard:
+    material: paper
+    data:
+      item_name: <!i><lang:item.waystones.deepslate_shard>
+      lore:
+        - "<!i><gray>将这块碎片插入块传送石盘就能锁定它"
+    model: waystones:item/deepslate_shard
