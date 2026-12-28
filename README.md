@@ -19,14 +19,14 @@ StarYanWayStones 把 **Waystones（传送石碑）** 模组的主要玩法带到
 
 | 组件 | 要求 | 说明 |
 |---|---|---|
-| **服务端** | **Paper 1.21.6+ 或其衍生服务端** | 菜单使用 Paper Dialog API（1.21.6 引入），旧版 Paper/Spigot 不支持。本项目在 **Leaf 26.3（Minecraft 26.3 的 Paper 分支）** 上实测。 |
+| **服务端** | **Paper 1.21.6+ 或其衍生服务端** | 菜单使用 Paper Dialog API（1.21.6 引入），旧版 Paper/Spigot 不支持。本项目已在 **Leaf 26.3（Minecraft 26.3 的 Paper 分支）** 与 **Leaves 1.21.11** 上实测。 |
 | **Java** | **Java 21 或更高** | 插件源码按 Java 21 编译；实际服务端（Leaf 26.3）使用 Java 25 运行。更高版本服务端请使用其要求的 JDK。 |
-| **CraftEngine** | **必需，实测 26.11** | 必须安装 CraftEngine 插件，否则 `StarYanWaystones` 不会启用。内容包原本面向 CraftEngine 26.12.1；本仓库已加入对 26.11 的 `warp_stone` 组件兼容修复并实测。其他版本未逐一测试，请优先使用与你的服务端匹配的 26.x 版本。 |
+| **CraftEngine** | **必需，已实测 26.11 与 26.12.1** | 必须安装 CraftEngine 插件，否则 `StarYanWaystones` 不会启用。内容包已在 **CraftEngine 26.11** 与 **CraftEngine 26.12.1** 上实测可用；本仓库已包含对 26.11 的 `warp_stone` 组件兼容修复（对 26.12.1 同样兼容）。其他版本未逐一测试，请优先使用与你的服务端匹配的 26.x 版本。 |
 | Geyser + CraftEngine 扩展 | 可选 | 仅在需要基岩版互通时安装。基岩版对 `BlockDisplay` 叠加显示支持有限；Java 版不受影响。 |
 | 客户端 | **无额外模组要求** | 纯服务端插件 + 服务器资源包；不像 Fabric 模组需要玩家安装。 |
 | Fabric / NeoForge | 不适用 | 这是 Paper 系插件，不是 Fabric 模组。 |
 
-> 推荐安装最新版的 **CraftEngine 26.12.1+**；如果你与我们的环境一致（Leaf 26.3 + CraftEngine 26.11），仓库里的兼容修复可以直接使用。其他服务端版本组合尚未验证，遇到问题请附上 `latest.log`。
+> **已验证组合：** Leaf 26.3 + CraftEngine 26.11；Leaves 1.21.11 + CraftEngine 26.12.1。其他服务端版本组合尚未逐一验证，遇到问题请附上 `latest.log`。
 
 ## 安装
 
